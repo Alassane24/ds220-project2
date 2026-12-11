@@ -7802,8 +7802,8 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h1 id="Project-title">Project title<a class="anchor-link" href="#Project-title">¶</a></h1><p><strong>Alassane Ndaw</strong> · DS 220 · Project 2: Data Analysis with Python</p>
-<p><em>One or two sentences: what this tutorial looks at and what the reader will learn.</em></p>
+<h1 id="Spotlight-and-Survival-in-the-Marvel-Universe">Spotlight and Survival in the Marvel Universe<a class="anchor-link" href="#Spotlight-and-Survival-in-the-Marvel-Universe">¶</a></h1><p><strong>Alassane Ndaw</strong> · DS 220 · Project 2: Data Analysis with Python</p>
+<p>This analysis of 16,000+ Marvel characters compares heroes and villains on spotlight and survival.</p>
 </div>
 </div>
 </div>
@@ -7814,7 +7814,7 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="1.-Motivation">1. Motivation<a class="anchor-link" href="#1.-Motivation">¶</a></h2><p><em>Why this data matters in general, and why it is worth analyzing with data science.</em></p>
+<h2 id="1.-Motivation">1. Motivation<a class="anchor-link" href="#1.-Motivation">¶</a></h2><p>Marvel comic characters feed the movies, shows, and games millions follow, including Marvel Rivals, which I play regularly. Villains outnumber heroes in Marvel's roster, raising a clear question about how both groups are used. Fans debate these patterns from gut feeling, while over 16,000 characters let me test them with numbers. This fan-edited wiki has missing values, duplicate labels, and heavy skew, making it a realistic cleaning exercise.</p>
 </div>
 </div>
 </div>
@@ -7825,9 +7825,9 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="2.-The-dataset">2. The dataset<a class="anchor-link" href="#2.-The-dataset">¶</a></h2><p>This dataset comes from FiveThirtyEight's <a href="https://github.com/fivethirtyeight/data/tree/master/comic-characters">comic-characters GitHub repository</a>, which was compiled for the 2014 article <a href="http://fivethirtyeight.com/features/women-in-comic-books/">"Comic Books Are Still Made By Men, For Men And About Men"</a>. FiveThirtyEight collected the data in 2014 by scraping the Marvel Wikia. They scraped character profiles on August 24, 2014, appearance counts on September 2, 2014, and first-appearance dates on October 6, 2014. The raw file contains 16,376 characters across 13 columns, with debut years spanning 1939 to 2013.</p>
-<p>Because the Marvel Wikia is a fan-edited wiki, the dataset is only as complete and consistent as its volunteer editors made it. That explains the missing values and duplicate labels encountered during cleaning. This means the data reflects an incomplete 2014 snapshot, with 1,096 characters missing appearance counts and 815 missing a debut year in the raw file.</p>
-<p>The data dictionary below describes the 8 columns kept after cleaning and renaming in Section 3.</p>
+<h2 id="2.-The-dataset">2. The dataset<a class="anchor-link" href="#2.-The-dataset">¶</a></h2><p>This dataset comes from FiveThirtyEight's <a href="https://github.com/fivethirtyeight/data/tree/master/comic-characters">comic-characters repo</a>, built for the 2014 article <a href="https://web.archive.org/web/20141015221933/http://fivethirtyeight.com/features/women-in-comic-books/">"Comic Books Are Still Made By Men, For Men And About Men"</a>. Scraped from the Marvel Wikia in 2014, the raw file has 16,376 characters across 13 columns, spanning 1939 to 2013.</p>
+<p>Because the wiki is fan-edited, records are only as complete as its volunteer editors made them. In this raw 2014 snapshot, 1,096 characters lack appearance counts and 815 lack debut years.</p>
+<p>The table below covers the 8 columns kept after cleaning.</p>
 <table>
 <thead>
 <tr>
@@ -7887,7 +7887,7 @@ a.anchor-link {
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [20]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [1]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
@@ -7909,7 +7909,7 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="3.-Loading-and-cleaning">3. Loading and cleaning<a class="anchor-link" href="#3.-Loading-and-cleaning">¶</a></h2><p><em>Load the CSV from the <code>data/</code> folder. Explain each cleaning step and why.</em></p>
+<h2 id="3.-Loading-and-cleaning">3. Loading and cleaning<a class="anchor-link" href="#3.-Loading-and-cleaning">¶</a></h2>
 </div>
 </div>
 </div>
@@ -8205,7 +8205,7 @@ Name: count, dtype: int64</pre>
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h4 id="1.-Drop-unused/sparse-columns-:">1. Drop unused/sparse columns :<a class="anchor-link" href="#1.-Drop-unused/sparse-columns-:">¶</a></h4><p>Dropping 5 columns: GSM (99.5% empty), EYE (60% empty), urlslug and page_id (wiki links, not character traits), and FIRST APPEARANCE (same info as Year).</p>
+<h4 id="1.-Drop-unused/sparse-columns">1. Drop unused/sparse columns<a class="anchor-link" href="#1.-Drop-unused/sparse-columns">¶</a></h4><p>Dropped GSM (99.5% empty), EYE (60%), wiki links, and duplicate FIRST APPEARANCE.</p>
 </div>
 </div>
 </div>
@@ -8230,7 +8230,7 @@ Name: count, dtype: int64</pre>
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h4 id="2.-Rename-remaining-columns-to-lowercase-(and-ID--%3E-identity)">2. Rename remaining columns to lowercase (and ID -&gt; identity)<a class="anchor-link" href="#2.-Rename-remaining-columns-to-lowercase-(and-ID--%3E-identity)">¶</a></h4><p>Lowercase names are faster to type and less error-prone, and renaming ID to identity clarifies that the column stores identity status (Secret, Public, etc.) rather than an ID number.</p>
+<h4 id="2.-Rename-remaining-columns-to-lowercase-(and-ID--%3E-identity)">2. Rename remaining columns to lowercase (and ID -&gt; identity)<a class="anchor-link" href="#2.-Rename-remaining-columns-to-lowercase-(and-ID--%3E-identity)">¶</a></h4><p>Lowercase names prevent typos, and identity reflects status instead of ID numbers.</p>
 </div>
 </div>
 </div>
@@ -8263,7 +8263,7 @@ Name: count, dtype: int64</pre>
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h4 id="3.-Drop-the-3-rows-missing-'alive'">3. Drop the 3 rows missing 'alive'<a class="anchor-link" href="#3.-Drop-the-3-rows-missing-'alive'">¶</a></h4><p>Removing 3 rows out of 16,376 is about 0.02% of the dataset, so dropping them is safe and won't affect the analysis.</p>
+<h4 id="3.-Drop-the-3-rows-missing-'alive'">3. Drop the 3 rows missing 'alive'<a class="anchor-link" href="#3.-Drop-the-3-rows-missing-'alive'">¶</a></h4><p>These 3 of 16,376 rows (0.02%) are safe to drop.</p>
 </div>
 </div>
 </div>
@@ -8288,7 +8288,7 @@ Name: count, dtype: int64</pre>
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h4 id="4.-Merge-hair-duplicates-and-strip-suffixes">4. Merge hair duplicates and strip suffixes<a class="anchor-link" href="#4.-Merge-hair-duplicates-and-strip-suffixes">¶</a></h4><p>Merging "No Hair" into "Bald" consolidates identical categories before stripping redundant suffixes like " Characters", which keeps chart labels clean and readable.</p>
+<h4 id="4.-Merge-hair-duplicates-and-strip-suffixes">4. Merge hair duplicates and strip suffixes<a class="anchor-link" href="#4.-Merge-hair-duplicates-and-strip-suffixes">¶</a></h4><p>Merged "No Hair" into "Bald" and stripped suffixes for cleaner chart labels.</p>
 </div>
 </div>
 </div>
@@ -8317,7 +8317,7 @@ Name: count, dtype: int64</pre>
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h4 id="5.-Fill-blanks-in-category-columns-with-'Unknown'">5. Fill blanks in category columns with 'Unknown'<a class="anchor-link" href="#5.-Fill-blanks-in-category-columns-with-'Unknown'">¶</a></h4><p>Dropping every row with a blank in identity, align, hair, or sex would lose 7,591 characters (46% of the dataset), so filling them with "Unknown" preserves the rest of their data.</p>
+<h4 id="5.-Fill-blanks-in-category-columns-with-'Unknown'">5. Fill blanks in category columns with 'Unknown'<a class="anchor-link" href="#5.-Fill-blanks-in-category-columns-with-'Unknown'">¶</a></h4><p>Dropping blanks would lose 7,588 rows (46.3%), so filling with "Unknown" keeps them.</p>
 </div>
 </div>
 </div>
@@ -8343,7 +8343,7 @@ Name: count, dtype: int64</pre>
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h4 id="6.-Convert-year-to-nullable-integer%23-6.-Convert-year-to-nullable-integer">6. Convert year to nullable integer# 6. Convert year to nullable integer<a class="anchor-link" href="#6.-Convert-year-to-nullable-integer%23-6.-Convert-year-to-nullable-integer">¶</a></h4><p>Using pandas' nullable Int64 type displays years as whole numbers (1962 instead of 1962.0) while still supporting the 812 missing values.</p>
+<h4 id="6.-Convert-year-to-nullable-integer">6. Convert year to nullable integer<a class="anchor-link" href="#6.-Convert-year-to-nullable-integer">¶</a></h4><p>Nullable Int64 shows whole years while still allowing the 812 blanks.</p>
 </div>
 </div>
 </div>
@@ -8437,7 +8437,7 @@ Name: count, dtype: int64
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="4.-Exploratory-analysis">4. Exploratory analysis<a class="anchor-link" href="#4.-Exploratory-analysis">¶</a></h2><p><em>First look at the data: <code>head()</code>, <code>info()</code>, <code>describe()</code>, a few charts.</em></p>
+<h2 id="4.-Exploratory-analysis">4. Exploratory analysis<a class="anchor-link" href="#4.-Exploratory-analysis">¶</a></h2>
 </div>
 </div>
 </div>
@@ -8448,7 +8448,7 @@ Name: count, dtype: int64
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>Across the 16,373 cleaned characters, 15,280 have appearance counts and 15,561 have debut years because missing values in those two columns were intentionally kept as blanks during cleaning. Debut years span from 1939 to 2013 with a median of 1990. Half of all dated characters debuted in 1990 or later, which sets up the 1990s expansion explored in Q7. The summary statistics and log-scale histogram also show an extreme right skew in appearances. Half of the characters with recorded counts appear 3 or fewer times (median 3.0), and three-quarters appear 8 or fewer times at the 75th percentile. At the top end, the maximum still reaches 4,043 appearances. This means the gap between the mean (17.0) and the median (3.0) would distort the picture on its own, which is why Q3 and Q5 rely on medians instead of averages alone.</p>
+<p>Half of dated characters debuted in 1990 or later, setting up the 1990s boom in Q7. Appearances show extreme right skew, with a median of 3.0 and 75% at 8 or fewer. Because superstars pull the mean to 17.0, using averages alone misleads, so Q3 and Q5 rely on medians.</p>
 </div>
 </div>
 </div>
@@ -8457,7 +8457,7 @@ Name: count, dtype: int64
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [27]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [14]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="n">df</span><span class="o">.</span><span class="n">describe</span><span class="p">()</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">1</span><span class="p">))</span>
@@ -8509,7 +8509,7 @@ max         4043.0   2013.0
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="5.-Questions">5. Questions<a class="anchor-link" href="#5.-Questions">¶</a></h2><p><em>List your 8 to 10 questions here in plain English, then answer each one below.</em></p>
+<h2 id="5.-Questions">5. Questions<a class="anchor-link" href="#5.-Questions">¶</a></h2><p>The eight questions below cover character usage (Q1 to Q3), survival rates (Q4 and Q5), roster shifts over time (Q6 and Q7), and the "bald villain" trope (Q8).</p>
 </div>
 </div>
 </div>
@@ -8520,7 +8520,7 @@ max         4043.0   2013.0
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="Q1.-Who-are-the-top-10-most-used-Marvel-characters-of-all-time,-and-what-are-their-alignments-and-genders?">Q1. Who are the top 10 most-used Marvel characters of all time, and what are their alignments and genders?<a class="anchor-link" href="#Q1.-Who-are-the-top-10-most-used-Marvel-characters-of-all-time,-and-what-are-their-alignments-and-genders?">¶</a></h3><p>All 10 of Marvel's most-appearing characters are male. Spider-Man leads with 4,043 appearances, followed by Captain America (3,360), Wolverine (3,061), Iron Man (2,961), and Thor (2,258). By alignment, the top 10 has 8 Good characters, 2 Neutral characters (Wolverine and Scott Summers), and zero villains. Together, these 10 characters make up just 0.06% of the roster while accounting for 10.0% of all appearances in the dataset (25,916 total). This means a tiny fraction of the cast takes up a large share of the spotlight while the rest of the roster stays in the background.</p>
+<h3 id="Q1.-Who-are-the-top-10-most-used-Marvel-characters-of-all-time,-and-what-are-their-alignments-and-genders?">Q1. Who are the top 10 most-used Marvel characters of all time, and what are their alignments and genders?<a class="anchor-link" href="#Q1.-Who-are-the-top-10-most-used-Marvel-characters-of-all-time,-and-what-are-their-alignments-and-genders?">¶</a></h3><p>All 10 top Marvel characters are male, with 8 Good, 2 Neutral (Wolverine and Scott Summers), and zero villains. Together, they make up 0.06% of the roster while accounting for 10.0% of all appearances (25,916 total). A tiny core holds the spotlight while almost everyone else stays in the background.</p>
 </div>
 </div>
 </div>
@@ -8529,7 +8529,7 @@ max         4043.0   2013.0
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [17]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [15]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">top10</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">nlargest</span><span class="p">(</span><span class="mi">10</span><span class="p">,</span> <span class="s2">"appearances"</span><span class="p">)[[</span><span class="s2">"name"</span><span class="p">,</span> <span class="s2">"appearances"</span><span class="p">,</span> <span class="s2">"align"</span><span class="p">,</span> <span class="s2">"sex"</span><span class="p">]]</span>
@@ -8588,7 +8588,7 @@ Top 10 (0.06% of roster): 25,916 (10.0% of all appearances)
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="Q2.-How-is-the-Marvel-Universe-split-between-good,-bad,-and-neutral-characters-overall?">Q2. How is the Marvel Universe split between good, bad, and neutral characters overall?<a class="anchor-link" href="#Q2.-How-is-the-Marvel-Universe-split-between-good,-bad,-and-neutral-characters-overall?">¶</a></h3><p>Out of all 16,373 characters (including Unknown), villains (Bad) make up the largest group at 6,720 characters (41.0%). Heroes (Good) total 4,636 characters (28.3%), so villains outnumber them by 2,084. Neutral characters account for 2,208 (13.5%), while 2,809 characters (17.2%) have an Unknown alignment. If Marvel creates more villains because antagonists are rotated out while the same core heroes are reused, heroes should have more appearances per character. Q3 tests whether that pattern holds up in the dataset.</p>
+<h3 id="Q2.-How-is-the-Marvel-Universe-split-between-good,-bad,-and-neutral-characters-overall?">Q2. How is the Marvel Universe split between good, bad, and neutral characters overall?<a class="anchor-link" href="#Q2.-How-is-the-Marvel-Universe-split-between-good,-bad,-and-neutral-characters-overall?">¶</a></h3><p>Across all 16,373 characters (including Unknown), villains (Bad) form the largest group at 6,720 (41.0%). Heroes (Good) total 4,636 (28.3%), putting villains ahead by 2,084. If Marvel creates more villains because antagonists rotate out while core heroes get reused, heroes should have more appearances per character. Q3 tests that pattern directly.</p>
 </div>
 </div>
 </div>
@@ -8597,7 +8597,7 @@ Top 10 (0.06% of roster): 25,916 (10.0% of all appearances)
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [18]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [16]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">align_counts</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="s2">"align"</span><span class="p">]</span><span class="o">.</span><span class="n">value_counts</span><span class="p">()</span>
@@ -8647,7 +8647,7 @@ Neutral   2208     13.5
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="Q3.-Do-heroes-get-more-appearances-on-average-than-villains,-even-if-villains-outnumber-them-in-total-characters?">Q3. Do heroes get more appearances on average than villains, even if villains outnumber them in total characters?<a class="anchor-link" href="#Q3.-Do-heroes-get-more-appearances-on-average-than-villains,-even-if-villains-outnumber-them-in-total-characters?">¶</a></h3><p>The appearance data confirms the prediction from Q2 that heroes are reused while villains are used briefly and rotated out. For this question, rows missing appearance counts were dropped so those characters would not artificially lower the "2 or fewer" percentages. That leaves 4,310 heroes, 6,352 villains, and 2,093 neutral characters. Nearly half of all villains (49.5%) appear 2 or fewer times, compared to roughly a third of heroes (33.8%). The typical hero also appears slightly more often, with a median of 5.0 appearances versus 3.0 for villains. On the mean, heroes average 34.9 appearances compared to 8.3 for villains (about four times higher). That wide gap between the hero median (5.0) and mean (34.9) shows that a handful of flagship characters pull the average up. Neutral characters fall in between on the mean (19.6) and the share appearing 2 or fewer times (46.6%), while matching villains at a median of 3.0. This means about half of all antagonists disappear after just a few issues while a smaller core of heroes stays in circulation.</p>
+<h3 id="Q3.-Do-heroes-get-more-appearances-on-average-than-villains,-even-if-villains-outnumber-them-in-total-characters?">Q3. Do heroes get more appearances on average than villains, even if villains outnumber them in total characters?<a class="anchor-link" href="#Q3.-Do-heroes-get-more-appearances-on-average-than-villains,-even-if-villains-outnumber-them-in-total-characters?">¶</a></h3><p>The data confirms Q2's prediction that heroes get reused while villains rotate out. Nearly half of villains (49.5%) appear 2 or fewer times, versus 33.8% of heroes. Heroes also lead in median (5.0 versus 3.0) and mean appearances (34.9 versus 8.3, about four times higher). Antagonists often disappear after a few issues while core heroes stay in circulation.</p>
 </div>
 </div>
 </div>
@@ -8656,10 +8656,12 @@ Neutral   2208     13.5
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [21]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [17]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="n">known_align</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="n">df</span><span class="p">[</span><span class="s2">"align"</span><span class="p">]</span><span class="o">.</span><span class="n">isin</span><span class="p">([</span><span class="s2">"Good"</span><span class="p">,</span> <span class="s2">"Bad"</span><span class="p">,</span> <span class="s2">"Neutral"</span><span class="p">])]</span><span class="o">.</span><span class="n">dropna</span><span class="p">(</span><span class="n">subset</span><span class="o">=</span><span class="p">[</span><span class="s2">"appearances"</span><span class="p">])</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># Q3: Drop rows missing appearances so blanks do not artificially lower the "2 or fewer" share</span>
+<span class="c1"># (leaves 4,310 Good, 6,352 Bad, and 2,093 Neutral characters).</span>
+<span class="n">known_align</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="n">df</span><span class="p">[</span><span class="s2">"align"</span><span class="p">]</span><span class="o">.</span><span class="n">isin</span><span class="p">([</span><span class="s2">"Good"</span><span class="p">,</span> <span class="s2">"Bad"</span><span class="p">,</span> <span class="s2">"Neutral"</span><span class="p">])]</span><span class="o">.</span><span class="n">dropna</span><span class="p">(</span><span class="n">subset</span><span class="o">=</span><span class="p">[</span><span class="s2">"appearances"</span><span class="p">])</span>
 
 <span class="n">align_app</span> <span class="o">=</span> <span class="p">(</span>
     <span class="n">known_align</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"align"</span><span class="p">)[</span><span class="s2">"appearances"</span><span class="p">]</span>
@@ -8724,7 +8726,7 @@ Neutral   2093     3.0  19.6            46.6
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="Q4.-Are-villains-more-likely-to-be-killed-off-than-heroes?">Q4. Are villains more likely to be killed off than heroes?<a class="anchor-link" href="#Q4.-Are-villains-more-likely-to-be-killed-off-than-heroes?">¶</a></h3><p>Villains are about 1.6 times as likely to be killed off as heroes, with 28.7% deceased (1,929 of 6,720) compared to 18.2% of heroes (843 of 4,636), while neutral characters fall in between at 23.9%. Even so, 71.3% of villains are still alive, so most antagonists are not actually killed off. Combined with Q3, the pattern is clear: villains both appear less often and die at higher rates than heroes.</p>
+<h3 id="Q4.-Are-villains-more-likely-to-be-killed-off-than-heroes?">Q4. Are villains more likely to be killed off than heroes?<a class="anchor-link" href="#Q4.-Are-villains-more-likely-to-be-killed-off-than-heroes?">¶</a></h3><p>Villains are about 1.6 times as likely to be killed off as heroes, with 28.7% deceased (1,929 of 6,720) versus 18.2% of heroes (843 of 4,636) and 23.9% of neutral characters. Even so, 71.3% of villains remain alive. Combined with Q3, villains both appear less often and die at higher rates than heroes.</p>
 </div>
 </div>
 </div>
@@ -8733,7 +8735,7 @@ Neutral   2093     3.0  19.6            46.6
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [22]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [18]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">align_alive</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="n">df</span><span class="p">[</span><span class="s2">"align"</span><span class="p">]</span><span class="o">.</span><span class="n">isin</span><span class="p">([</span><span class="s2">"Good"</span><span class="p">,</span> <span class="s2">"Bad"</span><span class="p">,</span> <span class="s2">"Neutral"</span><span class="p">])]</span>
@@ -8791,7 +8793,7 @@ Neutral      23.9    76.1
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="Q5.-Do-characters-with-secret-identities-appear-more-often,-and-survive-at-higher-rates,-than-characters-with-public-identities?">Q5. Do characters with secret identities appear more often, and survive at higher rates, than characters with public identities?<a class="anchor-link" href="#Q5.-Do-characters-with-secret-identities-appear-more-often,-and-survive-at-higher-rates,-than-characters-with-public-identities?">¶</a></h3><p>Hiding an identity does not protect Marvel characters in this dataset, and the appearance results are mixed. To compare Secret and Public identities directly, this analysis sets aside characters listed as "No Dual" (1,788) and "Known to Authorities" (15). The total counts include 6,275 Secret-identity characters and 4,528 Public-identity characters, while the appearance metrics only cover characters with recorded appearance data (5,919 Secret and 4,281 Public). On appearances, the typical Secret-identity character shows up slightly more often with a median of 4.0 compared to 3.0 for Public identities. The mean moves the other way, with Public-identity characters averaging 23.4 appearances versus 17.4 for Secret identities. This follows the same skew seen in Q3, where major Public-identity heroes like Captain America, Iron Man, and the Fantastic Four pull the average up. On survival, the data gives a clear no. Secret-identity characters are slightly less likely to be alive at 74.1% compared to 76.9% for Public-identity characters, a 2.8-point gap.</p>
+<h3 id="Q5.-Do-characters-with-secret-identities-appear-more-often,-and-survive-at-higher-rates,-than-characters-with-public-identities?">Q5. Do characters with secret identities appear more often, and survive at higher rates, than characters with public identities?<a class="anchor-link" href="#Q5.-Do-characters-with-secret-identities-appear-more-often,-and-survive-at-higher-rates,-than-characters-with-public-identities?">¶</a></h3><p>Hiding an identity offers no survival protection, and appearance results are mixed. Secret identities lead in median appearances (4.0 versus 3.0 for Public), while Public identities lead in mean (23.4 versus 17.4). Public superstars like Captain America, Iron Man, and the Fantastic Four pull that average up. Secret identities also trail slightly on survival (74.1% versus 76.9% alive).</p>
 </div>
 </div>
 </div>
@@ -8800,10 +8802,12 @@ Neutral      23.9    76.1
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [23]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [19]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="n">id_subset</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="n">df</span><span class="p">[</span><span class="s2">"identity"</span><span class="p">]</span><span class="o">.</span><span class="n">isin</span><span class="p">([</span><span class="s2">"Secret"</span><span class="p">,</span> <span class="s2">"Public"</span><span class="p">])]</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># Q5: Set aside "No Dual" (1,788) and "Known to Authorities" (15) to compare Secret vs. Public directly.</span>
+<span class="c1"># Total counts are 6,275 Secret and 4,528 Public; appearance metrics use rows with data (5,919 and 4,281).</span>
+<span class="n">id_subset</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="n">df</span><span class="p">[</span><span class="s2">"identity"</span><span class="p">]</span><span class="o">.</span><span class="n">isin</span><span class="p">([</span><span class="s2">"Secret"</span><span class="p">,</span> <span class="s2">"Public"</span><span class="p">])]</span>
 
 <span class="n">id_stats</span> <span class="o">=</span> <span class="n">id_subset</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"identity"</span><span class="p">)</span><span class="o">.</span><span class="n">agg</span><span class="p">(</span>
     <span class="n">count</span><span class="o">=</span><span class="p">(</span><span class="s2">"name"</span><span class="p">,</span> <span class="s2">"count"</span><span class="p">),</span>
@@ -8860,7 +8864,7 @@ Wolverine (James \"Logan\" Howlett)   Public
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="Q6.-How-has-the-share-of-newly-introduced-female-characters-changed-by-decade-from-the-1940s-to-the-2010s?">Q6. How has the share of newly introduced female characters changed by decade from the 1940s to the 2010s?<a class="anchor-link" href="#Q6.-How-has-the-share-of-newly-introduced-female-characters-changed-by-decade-from-the-1940s-to-the-2010s?">¶</a></h3><p>The share of new female characters roughly tripled from 10.0% in the 1940s to 30.6% in the partial 2010s (2010 to 2013). After bouncing up to 17.2% in the 1950s (only 302 characters), the rate dipped to 11.7% in the 1960s as Marvel created its core superhero lineup. Representation then rose steadily from 19.6% in the 1970s to 30.6% in the 2010s. These figures keep Unknown sex in the denominator, since excluding it shifts each decade by less than 2 points (32.0% in the 2010s). Because the share never passes about 31%, roughly 2 of every 3 new characters were still male even in the 2010s (64.6%).</p>
+<h3 id="Q6.-How-has-the-share-of-newly-introduced-female-characters-changed-by-decade-from-the-1940s-to-the-2010s?">Q6. How has the share of newly introduced female characters changed by decade from the 1940s to the 2010s?<a class="anchor-link" href="#Q6.-How-has-the-share-of-newly-introduced-female-characters-changed-by-decade-from-the-1940s-to-the-2010s?">¶</a></h3><p>The share of new female characters roughly tripled from 10.0% in the 1940s to 30.6% in the partial 2010s. After a small 1950s spike (17.2%), it dipped to 11.7% in the 1960s as Marvel built its core lineup, then climbed steadily. Even in the 2010s, roughly 2 of 3 new characters were male (64.6%).</p>
 </div>
 </div>
 </div>
@@ -8869,10 +8873,12 @@ Wolverine (James \"Logan\" Howlett)   Public
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [24]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [20]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="n">dated</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">dropna</span><span class="p">(</span><span class="n">subset</span><span class="o">=</span><span class="p">[</span><span class="s2">"year"</span><span class="p">])</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># Q6: Percentages keep Unknown sex in the denominator.</span>
+<span class="c1"># Excluding it shifts each decade by under 2 points (32.0% in the 2010s).</span>
+<span class="n">dated</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">dropna</span><span class="p">(</span><span class="n">subset</span><span class="o">=</span><span class="p">[</span><span class="s2">"year"</span><span class="p">])</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
 <span class="n">dated</span><span class="p">[</span><span class="s2">"decade"</span><span class="p">]</span> <span class="o">=</span> <span class="p">(</span><span class="n">dated</span><span class="p">[</span><span class="s2">"year"</span><span class="p">]</span> <span class="o">//</span> <span class="mi">10</span><span class="p">)</span> <span class="o">*</span> <span class="mi">10</span>
 
 <span class="c1"># Filter to 1940s–2010s (1939 has very few characters)</span>
@@ -8945,7 +8951,7 @@ decade
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="Q7.-Which-decade-introduced-the-most-Marvel-characters,-and-how-did-the-hero-to-villain-ratio-shift-across-decades?">Q7. Which decade introduced the most Marvel characters, and how did the hero-to-villain ratio shift across decades?<a class="anchor-link" href="#Q7.-Which-decade-introduced-the-most-Marvel-characters,-and-how-did-the-hero-to-villain-ratio-shift-across-decades?">¶</a></h3><p>Character introductions peaked in the 1990s at 3,657, ahead of the 2000s at 3,086. A villain boom drove that 1990s peak with 1,636 villains against 831 heroes (a 0.51 ratio), the most villains of any decade. The hero-to-villain ratio stayed below 1.0 in 6 of 8 decades. The only exceptions were the small 1950s sample (1.03 across 302 characters) and the 2000s (1.17), where 1,090 heroes clearly outnumbered 928 villains. The 2010s total dropped to 1,041 mostly because the dataset stops in 2013, though yearly output also slowed from about 309 characters per year in the 2000s to 260. Outside that 2000s flip, Marvel consistently expanded its cast by creating more villains than heroes.</p>
+<h3 id="Q7.-Which-decade-introduced-the-most-Marvel-characters,-and-how-did-the-hero-to-villain-ratio-shift-across-decades?">Q7. Which decade introduced the most Marvel characters, and how did the hero-to-villain ratio shift across decades?<a class="anchor-link" href="#Q7.-Which-decade-introduced-the-most-Marvel-characters,-and-how-did-the-hero-to-villain-ratio-shift-across-decades?">¶</a></h3><p>Introductions peaked in the 1990s at 3,657, driven by a villain boom (1,636 villains versus 831 heroes, 0.51 ratio). The hero-to-villain ratio stayed below 1.0 in 6 of 8 decades. Only the small 1950s sample (1.03) and the 2000s flip (1.17) went higher. Outside that 2000s shift, Marvel consistently created more villains than heroes.</p>
 </div>
 </div>
 </div>
@@ -8954,7 +8960,7 @@ decade
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [25]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [21]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">decade_counts</span> <span class="o">=</span> <span class="n">dated</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"decade"</span><span class="p">)</span><span class="o">.</span><span class="n">size</span><span class="p">()</span>
@@ -9037,7 +9043,7 @@ Name: new_chars_per_year, dtype: int64
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="Q8.-Is-the-%22bald-villain%22-trope-actually-real-in-Marvel-comics,-or-are-bald-characters-just-as-likely-to-be-heroes?">Q8. Is the "bald villain" trope actually real in Marvel comics, or are bald characters just as likely to be heroes?<a class="anchor-link" href="#Q8.-Is-the-%22bald-villain%22-trope-actually-real-in-Marvel-comics,-or-are-bald-characters-just-as-likely-to-be-heroes?">¶</a></h3><p>The "bald villain" trope holds up in the Marvel dataset. Of the 1,797 bald characters with a known alignment (including the "No Hair" group merged during cleaning), 63.3% are villains. That sits 13.7 percentage points above the 49.5% villain baseline across all 13,564 characters with a known alignment, or about 1.3 times the baseline rate. Bald characters are also far less likely to be heroes. Only 18.3% are Good and 18.4% are Neutral, compared to 34.2% Good across all characters with a known alignment. This means Marvel writes bald characters as villains at a much higher rate, even after accounting for how many villains already exist in the dataset.</p>
+<h3 id="Q8.-Is-the-%22bald-villain%22-trope-actually-real-in-Marvel-comics,-or-are-bald-characters-just-as-likely-to-be-heroes?">Q8. Is the "bald villain" trope actually real in Marvel comics, or are bald characters just as likely to be heroes?<a class="anchor-link" href="#Q8.-Is-the-%22bald-villain%22-trope-actually-real-in-Marvel-comics,-or-are-bald-characters-just-as-likely-to-be-heroes?">¶</a></h3><p>The "bald villain" trope holds up in the data. Among 1,797 bald characters with a known alignment, 63.3% are villains, sitting 13.7 percentage points above the 49.5% overall baseline (about 1.3 times higher). Bald characters are also far less likely to be heroes, with only 18.3% Good compared to 34.2% overall.</p>
 </div>
 </div>
 </div>
@@ -9046,7 +9052,7 @@ Name: new_chars_per_year, dtype: int64
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [26]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [22]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">align_hair</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="n">df</span><span class="p">[</span><span class="s2">"align"</span><span class="p">]</span><span class="o">.</span><span class="n">isin</span><span class="p">([</span><span class="s2">"Good"</span><span class="p">,</span> <span class="s2">"Bad"</span><span class="p">,</span> <span class="s2">"Neutral"</span><span class="p">])]</span>
@@ -9115,7 +9121,7 @@ Name: proportion, dtype: float64
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="6.-Insights">6. Insights<a class="anchor-link" href="#6.-Insights">¶</a></h2><p><em>What the answers mean together, written as advice or a short user story someone could act on.</em></p>
+<h2 id="6.-Insights">6. Insights<a class="anchor-link" href="#6.-Insights">¶</a></h2><p>For a game designer or comic editor building a Marvel roster, these results show how unbalanced the catalog is. Picking by appearance count locks a lineup into a tiny group of male flagship characters (Q1), even though villains outnumber heroes (Q2 and Q7). Villains cycle out faster and die more often (Q3 and Q4), while secret identities offer no real protection (Q5). To build a fresher cast without repeating bald villain clichés (Q8), teams should pull from recent decades where female representation grew (Q6).</p>
 </div>
 </div>
 </div>
@@ -9126,7 +9132,15 @@ Name: proportion, dtype: float64
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="7.-Resources">7. Resources<a class="anchor-link" href="#7.-Resources">¶</a></h2><p><em>Links for readers: the dataset page, pandas docs, related articles.</em></p>
+<h2 id="7.-Resources">7. Resources<a class="anchor-link" href="#7.-Resources">¶</a></h2><ul>
+<li><a href="https://github.com/fivethirtyeight/data/tree/master/comic-characters">FiveThirtyEight Dataset</a>: Raw CSV and official README.</li>
+<li><a href="https://web.archive.org/web/20141015221933/http://fivethirtyeight.com/features/women-in-comic-books/">FiveThirtyEight Article (Archive)</a>: Original 2014 comic gender analysis.</li>
+<li><a href="https://marvel.fandom.com/wiki/Marvel_Database">Marvel Fandom Wiki</a>: Source wiki for updated profiles.</li>
+<li><a href="https://pandas.pydata.org/docs/">pandas Docs</a>: Reference for cleaning and filtering data.</li>
+<li><a href="https://pandas.pydata.org/docs/user_guide/groupby.html">pandas GroupBy Guide</a>: Grouping and aggregation for Q3, Q5, Q6, and Q7.</li>
+<li><a href="https://seaborn.pydata.org/">seaborn Docs</a>: Library used for categorical charts.</li>
+<li><a href="https://matplotlib.org/stable/">matplotlib Docs</a>: Sizing, log scales, and axis labels.</li>
+</ul>
 </div>
 </div>
 </div>
